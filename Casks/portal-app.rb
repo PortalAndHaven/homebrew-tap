@@ -1,6 +1,6 @@
 cask "portal-app" do
-  version "0.9.0"
-  sha256 "2ad436465393c949b7d66f602d51d12ea98fd10179b05171c21ea98bf7c4fad4"
+  version "0.9.1"
+  sha256 "a30098b1c5f18fce83f51bb8c5efd9dda871495c6d824d6aa62fd2e410bd18d5"
 
   url "https://github.com/PortalAndHaven/portal-and-haven/releases/download/v#{version}/Portal.dmg"
   name "Portal"

@@ -1,6 +1,6 @@
 cask "haven-app" do
-  version "0.9.0"
-  sha256 "9671a095767903335846b3a677ee8df1382d5bd33b3ab84acf4b696790ae145d"
+  version "0.9.1"
+  sha256 "0c5928da1d3e126775a66737f5c779e0aaf59270c653467555e3a66899ab83e6"
 
   url "https://github.com/PortalAndHaven/portal-and-haven/releases/download/v#{version}/Haven.dmg"
   name "Haven"
